@@ -1,0 +1,112 @@
+{
+  "name": "Vrund Patel",
+  "role": "Full-stack engineer",
+  "company": "Tech Ahir",
+  "location": "Gandhinagar, IN",
+  "site": "https://vrund-me.vercel.app",
+  "siteLabel": "vrund-me.vercel.app",
+  "email": "vrund4591@gmail.com",
+  "linkedin": "https://linkedin.com/in/vrund4591",
+  "parts": [
+    [
+      "TypeScript",
+      "Every layer"
+    ],
+    [
+      "React 19 / Next.js 16",
+      "Frontend"
+    ],
+    [
+      "Node / NestJS 11",
+      "Backend"
+    ],
+    [
+      "PostgreSQL / Prisma / Redis",
+      "Data"
+    ],
+    [
+      "Python / FastAPI / Cognee",
+      "AI"
+    ],
+    [
+      "Docker / Kubernetes / Helm",
+      "Infra"
+    ]
+  ],
+  "details": [
+    {
+      "sprite": "laptop",
+      "letter": "B",
+      "lines": [
+        "Ships whole",
+        "systems, solo"
+      ]
+    },
+    {
+      "sprite": "camera",
+      "letter": "C",
+      "lines": [
+        "Photographer,",
+        "cinematographer"
+      ]
+    },
+    {
+      "sprite": "plant",
+      "letter": "D",
+      "lines": [
+        "Builds for NGOs",
+        "and ESG teams"
+      ]
+    }
+  ],
+  "sheets": [
+    {
+      "id": "A-02",
+      "name": "RMC ERP",
+      "slug": "rmc",
+      "proof": [
+        "ERP for ready-mix concrete plants:",
+        "orders, batching, lab tests, dispatch, GST.",
+        "116 data models, solo, about 3.5 months."
+      ],
+      "stack": "NestJS / Next.js / Postgres / Redis"
+    },
+    {
+      "id": "A-03",
+      "name": "SwasthyaSetu",
+      "slug": "swasthyasetu",
+      "proof": [
+        "Live district view of every PHC and CHC.",
+        "Moves near-expiry stock to a clinic",
+        "before it runs out. EN / HI / GU."
+      ],
+      "stack": "NestJS / React PWA / Postgres / Gemini"
+    },
+    {
+      "id": "A-04",
+      "name": "ParikshaMind",
+      "slug": "parikshamind",
+      "proof": [
+        "Exam tutor that remembers each learner",
+        "across sessions, on a self-hosted",
+        "Cognee knowledge graph."
+      ],
+      "stack": "FastAPI / Cognee / LanceDB / React"
+    }
+  ],
+  "stamps": [
+    [
+      "Finalist",
+      "Odoo Hackathon 2025"
+    ],
+    [
+      "Finalist",
+      "AutonomousHacks",
+      "Google Developers"
+    ],
+    [
+      "Cinematographer",
+      "Xenesis 2024 / 2025"
+    ]
+  ]
+}

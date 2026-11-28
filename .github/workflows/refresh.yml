@@ -1,0 +1,41 @@
+name: Redraw revision sheets
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily, 08:47 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/profile.json", "scripts/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redraw
+  cancel-in-progress: false
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run refresh
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if the drawing changed
+        run: |
+          if git diff --quiet -- assets data README.md; then
+            echo "No new revisions."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets data README.md
+          git commit -m "Redraw revision sheets"
+          git push

@@ -1,0 +1,29 @@
+[
+  {
+    "repo": "RocketChat/fuselage",
+    "number": 1816,
+    "title": "fix(fuselage): ensure MultiSelect dropdown closes on addon click",
+    "url": "https://github.com/RocketChat/fuselage/pull/1816",
+    "state": "open",
+    "opened": "2026-01-02",
+    "merged": null
+  },
+  {
+    "repo": "excalidraw/excalidraw",
+    "number": 10590,
+    "title": "fix: elbow arrow ALT+drag duplication binding issue (#8435)",
+    "url": "https://github.com/excalidraw/excalidraw/pull/10590",
+    "state": "open",
+    "opened": "2026-01-02",
+    "merged": null
+  },
+  {
+    "repo": "topoteretes/cognee",
+    "number": 3528,
+    "title": "fix(migration): declare e_relationship_name key in GraphML export",
+    "url": "https://github.com/topoteretes/cognee/pull/3528",
+    "state": "merged",
+    "opened": "2026-06-27",
+    "merged": "2026-11-10"
+  }
+]

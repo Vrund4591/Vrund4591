@@ -1,0 +1,13 @@
+{
+  "name": "vrund4591-profile",
+  "private": true,
+  "type": "module",
+  "description": "Generator for the github.com/Vrund4591 profile README sheets",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "refresh": "node scripts/fetch-prs.mjs && node scripts/build.mjs"
+  },
+  "dependencies": {
+    "hersheytext": "2.0.0"
+  }
+}
