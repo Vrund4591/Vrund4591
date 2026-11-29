@@ -25,5 +25,23 @@
     "state": "merged",
     "opened": "2026-06-27",
     "merged": "2026-11-10"
+  },
+  {
+    "repo": "kubernetes-sigs/headlamp",
+    "number": 8886,
+    "title": "frontend: PluginSettings: Fix unnamed toggle and untranslatable label",
+    "url": "https://github.com/kubernetes-sigs/headlamp/pull/8886",
+    "state": "open",
+    "opened": "2026-11-29",
+    "merged": null
+  },
+  {
+    "repo": "RocketChat/Rocket.Chat",
+    "number": 44030,
+    "title": "fix(fuselage): close MultiSelect dropdown when the chevron is clicked",
+    "url": "https://github.com/RocketChat/Rocket.Chat/pull/44030",
+    "state": "open",
+    "opened": "2026-11-29",
+    "merged": null
   }
 ]

@@ -70,6 +70,8 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 | A | [RocketChat/fuselage#1816](https://github.com/RocketChat/fuselage/pull/1816) | fix(fuselage): ensure MultiSelect dropdown closes on addon click | in review |
 | B | [excalidraw/excalidraw#10590](https://github.com/excalidraw/excalidraw/pull/10590) | fix: elbow arrow ALT+drag duplication binding issue (#8435) | in review |
 | C | [topoteretes/cognee#3528](https://github.com/topoteretes/cognee/pull/3528) | fix(migration): declare e_relationship_name key in GraphML export | merged 2026-11-10 |
+| D | [kubernetes-sigs/headlamp#8886](https://github.com/kubernetes-sigs/headlamp/pull/8886) | frontend: PluginSettings: Fix unnamed toggle and untranslatable label | in review |
+| E | [RocketChat/Rocket.Chat#44030](https://github.com/RocketChat/Rocket.Chat/pull/44030) | fix(fuselage): close MultiSelect dropdown when the chevron is clicked | in review |
 <!-- revisions:end -->
 
 </details>
