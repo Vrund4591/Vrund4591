@@ -1,14 +1,5 @@
 [
   {
-    "repo": "RocketChat/fuselage",
-    "number": 1816,
-    "title": "fix(fuselage): ensure MultiSelect dropdown closes on addon click",
-    "url": "https://github.com/RocketChat/fuselage/pull/1816",
-    "state": "open",
-    "opened": "2026-01-02",
-    "merged": null
-  },
-  {
     "repo": "excalidraw/excalidraw",
     "number": 10590,
     "title": "fix: elbow arrow ALT+drag duplication binding issue (#8435)",

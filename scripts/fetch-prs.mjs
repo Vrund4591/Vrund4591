@@ -1,5 +1,5 @@
 // Fetch Vrund's public pull requests to repositories he does not own and write data/prs.json.
-// Kept: open and merged PRs. Dropped: closed-unmerged PRs and anything in a private repo.
+// Kept: open and merged PRs. Dropped: closed-unmerged PRs, open PRs in archived repos, and anything private.
 // Token: GITHUB_TOKEN (set by Actions) or GH_TOKEN; unauthenticated works too, at a lower rate limit.
 import fs from "node:fs";
 
@@ -16,7 +16,17 @@ if (!res.ok) {
 }
 const { items } = await res.json();
 
-const prs = items
+// An open PR in an archived repo can never merge, so it is not "in review".
+const archived = new Map();
+async function isArchived(repo) {
+  if (!archived.has(repo)) {
+    const r = await fetch(`https://api.github.com/repos/${repo}`, { headers });
+    archived.set(repo, r.ok ? (await r.json()).archived === true : false);
+  }
+  return archived.get(repo);
+}
+
+const all = items
   .map((it) => {
     const repo = it.repository_url.split("/").slice(-2).join("/");
     const merged = it.pull_request?.merged_at ?? null;
@@ -30,9 +40,12 @@ const prs = items
       merged: merged ? merged.slice(0, 10) : null,
     };
   })
-  .filter((p) => p.state !== "closed")
-  // oldest first, so revision letters stay stable as new PRs arrive
-  .sort((a, b) => a.opened.localeCompare(b.opened) || a.number - b.number);
+  .filter((p) => p.state !== "closed");
+
+const prs = [];
+for (const p of all) if (p.state === "merged" || !(await isArchived(p.repo))) prs.push(p);
+// oldest first, so revision letters stay stable as new PRs arrive
+prs.sort((a, b) => a.opened.localeCompare(b.opened) || a.number - b.number);
 
 fs.writeFileSync("data/prs.json", JSON.stringify(prs, null, 2) + "\n");
 console.log(`data/prs.json: ${prs.length} PRs (${prs.filter((p) => p.state === "merged").length} merged)`);
