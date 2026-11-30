@@ -31,9 +31,9 @@
     "number": 8886,
     "title": "frontend: PluginSettings: Fix unnamed toggle and untranslatable label",
     "url": "https://github.com/kubernetes-sigs/headlamp/pull/8886",
-    "state": "open",
+    "state": "merged",
     "opened": "2026-11-29",
-    "merged": null
+    "merged": "2026-11-29"
   },
   {
     "repo": "RocketChat/Rocket.Chat",
