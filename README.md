@@ -7,14 +7,14 @@ FORM: Engineering drawing set, my #1 grounded candidate, picked over the rolled 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 -->
 
-<a href="https://vrund-me.vercel.app">
+<a href="https://vrund.is-a.dev">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/a01-general-arrangement-dark.svg">
     <img src="assets/a01-general-arrangement-light.svg" width="100%" alt="Engineering drawing, sheet A-01: Vrund Patel's pixel-art character in front, three-quarter, side and rear views with pixel dimensions; details of a laptop, a camera and a plant; a revision table of upstream pull requests; a parts list of his stack; and a title block reading Vrund Patel, full-stack engineer, Tech Ahir, Gandhinagar.">
   </picture>
 </a>
 
-**[Portfolio and case studies →](https://vrund-me.vercel.app)** &nbsp;·&nbsp; [Résumé](https://vrund-me.vercel.app/resume) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/vrund4591) &nbsp;·&nbsp; [vrund4591@gmail.com](mailto:vrund4591@gmail.com)
+**[Portfolio and case studies →](https://vrund.is-a.dev)** &nbsp;·&nbsp; [Résumé](https://vrund.is-a.dev/resume) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/vrund4591) &nbsp;·&nbsp; [vrund4591@gmail.com](mailto:vrund4591@gmail.com)
 
 **General notes**
 
@@ -27,27 +27,27 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 
 | Sheet | Contents |
 | --- | --- |
-| A-02 | **[RMC ERP](https://vrund-me.vercel.app/case-studies/rmc)**: ERP for ready-mix concrete plants (orders, batching, lab tests, dispatch, GST). 116 data models, built solo in about 3.5 months. |
-| A-03 | **[SwasthyaSetu](https://vrund-me.vercel.app/case-studies/swasthyasetu)**: live district view of every PHC and CHC that moves near-expiry stock to a clinic before it runs out. English, Hindi, Gujarati. |
-| A-04 | **[ParikshaMind](https://vrund-me.vercel.app/case-studies/parikshamind)**: exam tutor that remembers each learner across sessions, on a self-hosted Cognee knowledge graph. |
+| A-02 | **[RMC ERP](https://vrund.is-a.dev/case-studies/rmc)**: ERP for ready-mix concrete plants (orders, batching, lab tests, dispatch, GST). 116 data models, built solo in about 3.5 months. |
+| A-03 | **[SwasthyaSetu](https://vrund.is-a.dev/case-studies/swasthyasetu)**: live district view of every PHC and CHC that moves near-expiry stock to a clinic before it runs out. English, Hindi, Gujarati. |
+| A-04 | **[ParikshaMind](https://vrund.is-a.dev/case-studies/parikshamind)**: exam tutor that remembers each learner across sessions, on a self-hosted Cognee knowledge graph. |
 | A-05 | **[Revisions](https://github.com/search?q=is%3Apr+author%3AVrund4591+-user%3AVrund4591&type=pullrequests)**: every upstream pull request, redrawn daily. |
 | A-06 | **Issued for**: finalist, Odoo Hackathon 2025. Finalist, AutonomousHacks (Google Developers). Cinematographer, Xenesis 2024 and 2025. |
 
-<a href="https://vrund-me.vercel.app/case-studies/rmc">
+<a href="https://vrund.is-a.dev/case-studies/rmc">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/a02-rmc-dark.svg">
     <img src="assets/a02-rmc-light.svg" width="100%" alt="Sheet A-02, RMC ERP: an ERP for ready-mix concrete plants covering orders, batching, lab tests, dispatch and GST. 116 data models, built solo in about 3.5 months with NestJS, Next.js, Postgres and Redis. Opens the case study.">
   </picture>
 </a>
 
-<a href="https://vrund-me.vercel.app/case-studies/swasthyasetu">
+<a href="https://vrund.is-a.dev/case-studies/swasthyasetu">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/a03-swasthyasetu-dark.svg">
     <img src="assets/a03-swasthyasetu-light.svg" width="100%" alt="Sheet A-03, SwasthyaSetu: a live district view of every PHC and CHC that moves near-expiry stock to a clinic before it runs out, in English, Hindi and Gujarati. NestJS, React PWA, Postgres and Gemini. Opens the case study.">
   </picture>
 </a>
 
-<a href="https://vrund-me.vercel.app/case-studies/parikshamind">
+<a href="https://vrund.is-a.dev/case-studies/parikshamind">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/a04-parikshamind-dark.svg">
     <img src="assets/a04-parikshamind-light.svg" width="100%" alt="Sheet A-04, ParikshaMind: an exam tutor that remembers each learner across sessions, on a self-hosted Cognee knowledge graph. FastAPI, Cognee, LanceDB and React. Opens the case study.">
