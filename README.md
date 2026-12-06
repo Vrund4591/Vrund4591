@@ -71,8 +71,8 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 | B | [topoteretes/cognee#3528](https://github.com/topoteretes/cognee/pull/3528) | fix(migration): declare e_relationship_name key in GraphML export | merged 2026-11-10 |
 | C | [kubernetes-sigs/headlamp#8886](https://github.com/kubernetes-sigs/headlamp/pull/8886) | frontend: PluginSettings: Fix unnamed toggle and untranslatable label | merged 2026-11-29 |
 | D | [RocketChat/Rocket.Chat#44030](https://github.com/RocketChat/Rocket.Chat/pull/44030) | fix(fuselage): close MultiSelect dropdown when the chevron is clicked | in review |
-| E | [kubernetes-sigs/headlamp#8959](https://github.com/kubernetes-sigs/headlamp/pull/8959) | frontend: registry: Stop adding processors as app-bar actions | in review |
-| F | [kubernetes-sigs/headlamp#8960](https://github.com/kubernetes-sigs/headlamp/pull/8960) | frontend: Tabs: Fix tab and panel ids and active panel focus | in review |
+| E | [kubernetes-sigs/headlamp#8959](https://github.com/kubernetes-sigs/headlamp/pull/8959) | frontend: registry: Stop adding processors as app-bar actions | merged 2026-12-05 |
+| F | [kubernetes-sigs/headlamp#8960](https://github.com/kubernetes-sigs/headlamp/pull/8960) | frontend: Tabs: Fix tab and panel ids and active panel focus | merged 2026-12-05 |
 | G | [is-a-dev/register#63615](https://github.com/is-a-dev/register/pull/63615) | Register vrund.is-a.dev | merged 2026-12-01 |
 <!-- revisions:end -->
 

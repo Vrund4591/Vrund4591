@@ -40,18 +40,18 @@
     "number": 8959,
     "title": "frontend: registry: Stop adding processors as app-bar actions",
     "url": "https://github.com/kubernetes-sigs/headlamp/pull/8959",
-    "state": "open",
+    "state": "merged",
     "opened": "2026-11-30",
-    "merged": null
+    "merged": "2026-12-05"
   },
   {
     "repo": "kubernetes-sigs/headlamp",
     "number": 8960,
     "title": "frontend: Tabs: Fix tab and panel ids and active panel focus",
     "url": "https://github.com/kubernetes-sigs/headlamp/pull/8960",
-    "state": "open",
+    "state": "merged",
     "opened": "2026-11-30",
-    "merged": null
+    "merged": "2026-12-05"
   },
   {
     "repo": "is-a-dev/register",
