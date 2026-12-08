@@ -18,6 +18,24 @@
     "merged": "2026-11-10"
   },
   {
+    "repo": "Samarth0016/tinyintent",
+    "number": 1,
+    "title": "Sync research",
+    "url": "https://github.com/Samarth0016/tinyintent/pull/1",
+    "state": "merged",
+    "opened": "2026-11-25",
+    "merged": "2026-11-25"
+  },
+  {
+    "repo": "Samarth0016/tinyintent",
+    "number": 2,
+    "title": "Revert accidental product merge (#1)",
+    "url": "https://github.com/Samarth0016/tinyintent/pull/2",
+    "state": "merged",
+    "opened": "2026-11-25",
+    "merged": "2026-11-25"
+  },
+  {
     "repo": "kubernetes-sigs/headlamp",
     "number": 8886,
     "title": "frontend: PluginSettings: Fix unnamed toggle and untranslatable label",
