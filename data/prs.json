@@ -1,14 +1,5 @@
 [
   {
-    "repo": "excalidraw/excalidraw",
-    "number": 10590,
-    "title": "fix: elbow arrow ALT+drag duplication binding issue (#8435)",
-    "url": "https://github.com/excalidraw/excalidraw/pull/10590",
-    "state": "open",
-    "opened": "2026-01-02",
-    "merged": null
-  },
-  {
     "repo": "topoteretes/cognee",
     "number": 3528,
     "title": "fix(migration): declare e_relationship_name key in GraphML export",
@@ -47,7 +38,7 @@
   {
     "repo": "RocketChat/Rocket.Chat",
     "number": 44030,
-    "title": "fix(fuselage): close MultiSelect dropdown when the chevron is clicked",
+    "title": "fix(fuselage): close select lists when the chevron is clicked",
     "url": "https://github.com/RocketChat/Rocket.Chat/pull/44030",
     "state": "open",
     "opened": "2026-11-29",
@@ -79,5 +70,14 @@
     "state": "merged",
     "opened": "2026-11-30",
     "merged": "2026-12-01"
+  },
+  {
+    "repo": "kubernetes-sigs/headlamp",
+    "number": 10016,
+    "title": "frontend: Notifications: Preserve explicit null cluster",
+    "url": "https://github.com/kubernetes-sigs/headlamp/pull/10016",
+    "state": "open",
+    "opened": "2026-12-29",
+    "merged": null
   }
 ]
